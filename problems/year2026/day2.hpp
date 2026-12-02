@@ -61,7 +61,7 @@ inline void part2() {
         count.erase(curr);
     }
 
-    println("{}", distance);
+    println("Part 2: {}", distance);
 }
 
 } // namespace day2
