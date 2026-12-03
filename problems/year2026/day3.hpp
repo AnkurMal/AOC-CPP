@@ -3,7 +3,6 @@
 #include "path.hpp"
 
 #include <algorithm>
-#include <cstddef>
 #include <fstream>
 #include <iterator>
 #include <print>
