@@ -3,6 +3,8 @@ add_rules("mode.debug", "mode.release")
 
 set_languages("c++26")
 -- set_optimize("fastest")
+set_warnings("all", "extra", "pedantic")
+set_policy("build.warning", true)
 add_requires("nlohmann_json")
 --add_cxxflags("-freflection", {force = true})
 
