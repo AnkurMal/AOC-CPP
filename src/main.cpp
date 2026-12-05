@@ -1,5 +1,5 @@
-#include "year2026/day4.hpp"
+#include "year2026/day5.hpp"
 
 int main() {
-    day4::part2();
+    day5::part2();
 }
